@@ -1,0 +1,17 @@
+.git/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.idea/
+.vscode/
+VUE/node_modules/
+FASTAPI/temp/
+FASTAPI/old_Main_AGENT_Server/
+FASTAPI/00数据库设计/
+分析:Study-Test/
+story/
+chat_sessions/
+*.md
+.DS_Store
+Thumbs.db

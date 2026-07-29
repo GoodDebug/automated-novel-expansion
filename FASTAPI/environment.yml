@@ -1,0 +1,18 @@
+name: novel-rag-agent
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  # --- Python 基础 ---
+  - python>=3.11,<3.12
+  - pip>=26
+
+  # --- 系统依赖（GPU 推理需要） ---
+  - libgcc>=15
+  - libstdcxx>=15
+  - openssl>=3.5
+  - sqlite>=3.53
+
+  # --- pip 安装的 Python 包（版本锁定见 requirements.txt） ---
+  - pip:
+    - -r requirements.txt
